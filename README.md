@@ -39,3 +39,4 @@ Desarrollado por Yeisy Gomez, 2025.
 
 ## Licencia
 Este proyecto es para fines educativos y no comerciales.
+# Galeria-arte

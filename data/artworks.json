@@ -1,0 +1,11 @@
+[
+  { "nombre": "Atardecer", "imagen": "img/atardecer.jpg" },
+  { "nombre": "Mona Lisa", "imagen": "img/monaLisa.jpg" },
+  { "nombre": "Piedras", "imagen": "img/piedras.jpg" },
+  { "nombre": "Pink", "imagen": "img/pink.jpg" },
+  { "nombre": "Moderno", "imagen": "img/moderno.jpg" },
+  { "nombre": "Colores", "imagen": "img/colores.jpg" },
+  { "nombre": "Montañas", "imagen": "img/montañas.jpg" },
+  { "nombre": "Cascada", "imagen": "img/cascada.jpg" },
+  { "nombre": "Monumento", "imagen": "img/monumento.jpg" }
+]

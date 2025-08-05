@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería Interactiva</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Galería Interactiva</h1>
+    <p>Explora obras y paisajes con estilo</p>
+  </header>
+
+  <main>
+    <section class="filtros">
+      <input type="text" id="busqueda" placeholder="Buscar por nombre..." />
+      <button onclick="ordenarAZ()">Ordenar A-Z</button>
+      <button onclick="ordenarZA()">Ordenar Z-A</button>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <!-- Imágenes insertadas dinámicamente -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Galería Interactiva | Desarrollado por Yeisy Gomez</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    <img class="modal-contenido" id="imgModal">
+    <div id="caption"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
